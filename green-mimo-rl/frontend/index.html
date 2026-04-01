@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green MIMO RL Optimizer</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <span class="green-text">GREEN</span> NETWORKS
+            </div>
+            <div class="status-badge" id="sim-status">SIMULATION: STANDBY</div>
+        </header>
+
+        <main>
+            <section class="controls-panel">
+                <div class="card glass">
+                    <h3>Simulation Control</h3>
+                    <div class="button-group">
+                        <button id="btn-start" class="btn-primary">START SIMULATION</button>
+                        <button id="btn-stop" class="btn-secondary">PAUSE</button>
+                        <button id="btn-train" class="btn-accent">TRAIN AGENT (100 EPS)</button>
+                        <button id="btn-reset" class="btn-danger">RESET</button>
+                    </div>
+                </div>
+
+                <div class="card glass stats-grid">
+                    <div class="stat-item">
+                        <label>ACTIVE ANTENNAS</label>
+                        <span id="stat-antennas">--</span>
+                    </div>
+                    <div class="stat-item">
+                        <label>TRAFFIC LOAD</label>
+                        <span id="stat-traffic">--</span>
+                    </div>
+                    <div class="stat-item">
+                        <label>AVG SINR</label>
+                        <span id="stat-sinr">--</span>
+                    </div>
+                    <div class="stat-item">
+                        <label>POWER SAVED</label>
+                        <span id="stat-power" class="green-text">--%</span>
+                    </div>
+                </div>
+            </section>
+
+            <section class="viz-panel">
+                <div class="card glass">
+                    <h3>MIMO Antenna Array (8x8)</h3>
+                    <div id="mimo-grid" class="antenna-grid"></div>
+                </div>
+                
+                <div class="card glass charting">
+                    <h3>Real-Time Performance</h3>
+                    <canvas id="performanceChart"></canvas>
+                </div>
+            </section>
+        </main>
+
+        <footer>
+            Built with RL-Agent v1.0 • Energy Efficient Networking
+        </footer>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
